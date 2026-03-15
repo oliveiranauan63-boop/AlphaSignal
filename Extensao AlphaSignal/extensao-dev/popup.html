@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>BacBo AI Capture</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+    
+    h1 {
+      font-size: 18px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    
+    .status {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    
+    .status.online {
+      background: rgba(16, 185, 129, 0.3);
+    }
+    
+    .status-text {
+      font-size: 14px;
+      font-weight: bold;
+    }
+    
+    .result-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    
+    .result-time {
+      font-size: 11px;
+      opacity: 0.7;
+      margin-bottom: 8px;
+    }
+    
+    .result-values {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    
+    .winner {
+      font-weight: bold;
+      color: #fbbf24;
+    }
+    
+    .result-winner {
+      text-align: center;
+      font-weight: bold;
+      font-size: 16px;
+      margin-top: 8px;
+    }
+    
+    .info {
+      text-align: center;
+      font-size: 11px;
+      opacity: 0.7;
+      margin-top: 15px;
+      line-height: 1.4;
+    }
+    
+    .total {
+      text-align: center;
+      font-size: 12px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎲 BacBo AI Capture</h1>
+  
+  <div id="status" class="status">
+    <div class="status-text">Aguardando...</div>
+  </div>
+  
+  <div id="lastResult"></div>
+  
+  <div class="info">
+    ✅ Extensão capturando resultados<br>
+    📤 Enviando para o backend<br>
+    🤖 IA analisando padrões
+  </div>
+  
+  <div class="total">
+    Total capturado: <strong id="totalCount">0</strong>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
